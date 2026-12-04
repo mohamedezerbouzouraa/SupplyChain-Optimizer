@@ -1,0 +1,9 @@
+﻿id,nom,ville,cout_fixe_tnd,capacite_kl_semaine,cout_manutention_tnd_kl,nb_camions
+E1,Entrepôt Tunis,V01,16000,150,2.2,6
+E2,Entrepôt Bizerte,V02,9000,70,2.8,3
+E3,Entrepôt Nabeul,V06,9500,70,2.8,3
+E4,Entrepôt Sousse,V08,13000,110,2.5,5
+E5,Entrepôt Kairouan,V10,7500,60,3.0,3
+E6,Entrepôt Sfax,V12,14000,110,2.4,5
+E7,Entrepôt Gabès,V14,8500,70,3.0,3
+E8,Entrepôt Gafsa,V13,7000,55,3.2,2

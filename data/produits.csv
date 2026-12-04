@@ -1,0 +1,4 @@
+﻿id,nom,cout_lancement_tnd,temps_lancement_h,prix_vente_tnd_kl
+P1,Nectar d'orange,900,2.0,1100
+P2,Limonade,750,1.5,800
+P3,Soda fruité,1100,2.5,850

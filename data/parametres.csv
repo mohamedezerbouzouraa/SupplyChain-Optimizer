@@ -1,0 +1,15 @@
+﻿cle,valeur,description
+cout_km_livraison_tnd_kl_km,0.35,"Coût de livraison estimé (module B) par kL et par km (tournées partielles, retours à vide, temps de chauffeur)"
+cout_km_approvisionnement_tnd_kl_km,0.08,Coût de transport usine -> entrepôt par kL et par km
+budget_entrepots_tnd,60000.0,Budget maximal d'ouverture des entrepôts (sur l'horizon)
+max_entrepots,5.0,Nombre maximal d'entrepôts ouverts
+min_entrepots,1.0,Nombre minimal d'entrepôts ouverts
+distance_service_max_km,220.0,Distance maximale entre un client et son entrepôt
+distance_locale_km,4.0,Distance locale entre deux points d'une même ville
+penalite_vente_perdue_tnd_kl,1500.0,Pénalité par kL de demande non satisfaite
+penalite_stock_securite_tnd_kl,1000.0,Pénalité par kL de stock de sécurité manquant
+stock_initial_semaines,0.3,Stock initial = fraction d'une semaine de demande
+stock_securite_semaines,0.25,Stock de sécurité final = fraction d'une semaine de demande
+surcout_achat_spot,0.35,Surcoût d'achat au comptant au-delà du stock contractuel
+duree_journee_min,600.0,Durée maximale d'une tournée (minutes)
+co2_kg_par_km,0.85,Émissions du camion (kg de CO2 par km)

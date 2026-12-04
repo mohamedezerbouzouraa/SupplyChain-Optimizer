@@ -1,0 +1,3 @@
+﻿id,nom,ville,heures_semaine,debit_kl_h,heures_sup_max,cout_heure_sup_tnd,cout_conditionnement_tnd_kl,cout_stockage_tnd_kl_semaine,capacite_stockage_kl
+U1,Usine Tunis Nord,V01,52,2.0,12,450,62,4.0,160
+U2,Usine Sfax,V12,46,2.2,10,420,58,3.6,150

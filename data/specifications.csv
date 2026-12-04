@@ -1,0 +1,12 @@
+﻿produit,attribut,min,max
+P1,jus,0.25,0.5
+P1,sucre,90.0,115.0
+P1,acide,2.5,6.0
+P2,jus,0.05,0.2
+P2,sucre,80.0,100.0
+P2,acide,3.0,5.0
+P3,jus,0.03,0.1
+P3,sucre,100.0,120.0
+P3,acide,1.0,2.5
+P3,co2,4.0,7.0
+P3,arome,0.8,2.0

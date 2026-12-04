@@ -1,0 +1,9 @@
+﻿id,nom,prix_tnd_kg,stock_kg_semaine,sucre,acide,jus,co2,arome
+M1,Eau traitée,0.004,100000000,0,0,0.0,0,0
+M2,Concentré d'orange,6.8,2600,650,30,6.0,0,0
+M3,Concentré de citron,8.9,450,80,450,5.0,0,0
+M4,Sucre cristal,2.4,12500,1000,0,0.0,0,0
+M5,Sirop de glucose,2.0,3000,700,0,0.0,0,0
+M6,Acide citrique,5.6,200,0,1000,0.0,0,0
+M7,Arôme naturel,24.0,70,0,0,0.0,0,1000
+M8,CO2 alimentaire,0.9,300,0,0,0.0,1000,0

@@ -1,0 +1,24 @@
+﻿id,nom,ville,type,lat,lon,fenetre_debut_min,fenetre_fin_min,service_min
+C01,Carrefour Lac,V01,Grande surface,36.7765,10.1455,0,360,48
+C02,Monoprix Menzah,V01,Grande surface,36.8005,10.1515,0,360,42
+C03,Magasin Général La Marsa,V01,Supérette,36.8245,10.1575,120,420,36
+C04,Grossiste Ben Arous,V01,Grossiste,36.7825,10.1635,0,600,45
+C05,Géant Bizerte,V02,Grande surface,37.2744,9.8619,0,360,36
+C06,Grossiste Menzel Bourguiba,V02,Grossiste,37.2984,9.8679,0,600,33
+C07,Magasin Général Béja,V03,Supérette,36.7076,9.1817,120,420,33
+C08,Grossiste Jendouba,V04,Grossiste,36.5071,8.7862,0,600,30
+C09,Supérette Le Kef,V05,Supérette,36.2126,8.7268,120,420,27
+C10,Hôtels Hammamet,V06,Hôtel,36.4441,10.7556,60,480,36
+C11,Grossiste Nabeul,V06,Grossiste,36.4681,10.7616,0,600,33
+C12,Zaghouan Distribution,V07,Supérette,36.3729,10.1729,120,420,24
+C13,Carrefour Sousse,V08,Grande surface,35.8196,10.6729,0,360,45
+C14,Hôtels Port El Kantaoui,V08,Hôtel,35.8436,10.6009,60,480,36
+C15,Grossiste Monastir,V09,Grossiste,35.7403,10.7813,0,600,33
+C16,Magasin Général Kairouan,V10,Grande surface,35.6781,10.0723,0,360,33
+C17,Sidi Bouzid Distribution,V11,Supérette,35.0622,9.4678,120,420,27
+C18,Géant Sfax,V12,Grande surface,34.7226,10.7483,0,360,45
+C19,Grossiste Sfax,V12,Grossiste,34.7466,10.7543,0,600,36
+C20,Gafsa Distribution,V13,Supérette,34.455,8.7842,120,420,30
+C21,Grossiste Gabès,V14,Grossiste,33.8695,10.1042,0,600,33
+C22,Médenine Distribution,V15,Supérette,33.3669,10.5175,120,420,30
+C23,Hôtels Tozeur,V16,Hôtel,33.8897,8.1515,60,480,24
